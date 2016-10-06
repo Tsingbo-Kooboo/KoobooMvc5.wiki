@@ -11,6 +11,7 @@ Features which can be useful:
     * View.cshtml needs to take parameteres in.
 
 Example of using.
+
 We have PagePlugin = Gallery and GalleryView.cshtml in plugin package file.
 Open Page designer and add GalleryView view to any position. Setup view parameteres like "Folder of images".
 And get html gallery on the page. 
