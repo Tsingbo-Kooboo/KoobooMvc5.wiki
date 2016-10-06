@@ -19,3 +19,4 @@ Open Page designer and add GalleryView view to any position. Setup view paramete
 And get html gallery on the page. 
 
 Codeless feature.
+It can serve for development many plugins for Kooboo like any other popular CMS has, than needs zero knowledge about programming.
